@@ -59,12 +59,10 @@ This project focuses on the design and development of a versatile, dual-mode rob
 
 ## ⚙️ Working Logic
 
-1. 
-**Gesture Mode:** The MPU6050 captures hand orientation. These tilt values are processed and sent via the **ESP-NOW protocol** to the car, which executes commands like forward, backward, left, or right.
+1. **Gesture Mode:** The MPU6050 captures hand orientation. These tilt values are processed and sent via the **ESP-NOW protocol** to the car, which executes commands like forward, backward, left, or right.
 
 
-2. 
-**Blynk Mode:** The car connects to a Wi-Fi network and the Blynk cloud. Users control the robot through virtual buttons on their mobile app from any location with internet access.
+2. **Blynk Mode:** The car connects to a Wi-Fi network and the Blynk cloud. Users control the robot through virtual buttons on their mobile app from any location with internet access.
 
 
 
